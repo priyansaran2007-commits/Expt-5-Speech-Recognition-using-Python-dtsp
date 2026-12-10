@@ -34,7 +34,7 @@ with sr.AudioFile(audio_file_path) as source:
         print(f"Could not request results from Google Speech Recognition service; {e}")
 
 # Path to your audio file
-audio_file_path = '/content/sai.wav'
+audio_file_path = '/content/saran.wav'
 
 r = sr.Recognizer()
 
